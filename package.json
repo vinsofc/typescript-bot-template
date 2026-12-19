@@ -1,0 +1,16 @@
+{
+	"scripts": {
+		"start": "bun lint && bun run src/index.ts",
+		"register": "bun run src/register.ts"
+	},
+	"devDependencies": {
+		"@types/bun": "latest",
+		"drizzle-kit": "^0.31.11"
+	},
+	"dependencies": {
+		"discord.js": "^14.28.1",
+		"drizzle-orm": "^0.45.4",
+		"pino": "^10.4.0",
+		"pino-pretty": "^13.2.0"
+	}
+}

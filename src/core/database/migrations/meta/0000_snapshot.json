@@ -1,0 +1,65 @@
+{
+  "version": "6",
+  "dialect": "sqlite",
+  "id": "aba73495-bd49-433e-8622-ece221e4551f",
+  "prevId": "00000000-0000-0000-0000-000000000000",
+  "tables": {
+    "cooldowns": {
+      "name": "cooldowns",
+      "columns": {
+        "userId": {
+          "name": "userId",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "slashId": {
+          "name": "slashId",
+          "type": "text",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        },
+        "expiration": {
+          "name": "expiration",
+          "type": "integer",
+          "primaryKey": false,
+          "notNull": true,
+          "autoincrement": false
+        }
+      },
+      "indexes": {
+        "cooldowns_slashId_unique": {
+          "name": "cooldowns_slashId_unique",
+          "columns": [
+            "slashId"
+          ],
+          "isUnique": true
+        }
+      },
+      "foreignKeys": {},
+      "compositePrimaryKeys": {
+        "cooldowns_userId_slashId_pk": {
+          "columns": [
+            "userId",
+            "slashId"
+          ],
+          "name": "cooldowns_userId_slashId_pk"
+        }
+      },
+      "uniqueConstraints": {},
+      "checkConstraints": {}
+    }
+  },
+  "views": {},
+  "enums": {},
+  "_meta": {
+    "schemas": {},
+    "tables": {},
+    "columns": {}
+  },
+  "internal": {
+    "indexes": {}
+  }
+}
